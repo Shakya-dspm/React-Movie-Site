@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      (function (location) {
+        var repository = "/React-Movie-Site/";
+        var route = location.pathname
+          .slice(repository.length)
+          .replace(/&/g, "~and~");
+        var search = location.search
+          .slice(1)
+          .replace(/&/g, "~and~");
+        var query = route ? "?/" + route : "";
+        if (search) query += (query ? "&" : "?") + search;
+        location.replace(location.origin + repository + query + location.hash);
+      })(window.location);
+    </script>
+  </head>
+  <body></body>
+</html>
