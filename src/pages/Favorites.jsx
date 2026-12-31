@@ -5,7 +5,7 @@ import MovieCard from "../components/MovieCard";
 function Favorites() {
   const { favorites } = useMovieContext();
 
-  if (favorites) {
+  if (favorites.length > 0) {
     return (
       <div className="favorites">
         <h2>Your Favorites</h2>
@@ -21,7 +21,7 @@ function Favorites() {
   return (
     <div className="favorites-empty">
       <p>No Favorite Movies Yet</p>
-      <p>Start ading movies to your favorites and they will appear here..</p>
+      <p>Start adding movies to your favorites and they will appear here..</p>
     </div>
   );
 }
