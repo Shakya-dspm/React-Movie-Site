@@ -1,5 +1,7 @@
 # React Movie Site
 
+**[Live demo](https://shakya-dspm.github.io/React-Movie-Site/)**
+
 A movie browsing app built with React and Vite, using data from The Movie Database (TMDB).
 
 ## Features
